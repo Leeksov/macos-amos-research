@@ -40,6 +40,7 @@ sprinkled between every real operation as anti-analysis noise.
 ```
 .
 ├── ANALYSIS.md                 # full technical write-up (logic, crypto, control flow)
+├── PROTOCOL.md                 # C2 protocol & exactly what data leaves the host
 ├── IOCS.md                     # indicators of compromise
 ├── strings/decoded_strings.txt # every recovered obfuscated string
 ├── tools/
