@@ -1,0 +1,19 @@
+# analysis databases / samples — do NOT commit the live malware or IDBs
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+helper_binary
+*.bin
+*.macho
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os
+.DS_Store
